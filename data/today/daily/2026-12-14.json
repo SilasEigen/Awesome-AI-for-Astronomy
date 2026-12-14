@@ -2,32 +2,6 @@
  "date": "2026-12-14",
  "papers": [
   {
-   "id": "2612.18793",
-   "title": "Conditional random field sampling for high-redshift extensions of lightcone simulations with application to CMB lensing",
-   "primary": "astro-ph.CO",
-   "categories": [
-    "astro-ph.CO"
-   ],
-   "published": "2026-12-11T16:30:25Z",
-   "comment": "11 pages, 7 figures. Submitted to MNRAS. Maps and code publicly available at http://www.star.ucl.ac.uk/GowerStreetSims/cmb_lensing/ and https://github.com/glass-dev/glass.ext.extend",
-   "journal_ref": "",
-   "doi": "",
-   "links": [
-    "https://github.com/glass-dev/glass.ext.extend"
-   ],
-   "authors": [
-    "Lorenzo Fusari",
-    "Niall Jeffrey",
-    "Benjamin Joachimi"
-   ],
-   "n_authors": 3,
-   "relevant": null,
-   "summary": "",
-   "topic": "Cosmology and Large-Scale Structure",
-   "model": null,
-   "excerpt": "We present a conditional sampling method that extends an N-body simulation-based lightcone with lognormal matter shells up to last scattering, which enables accurate modelling of lensing by the cosmic microwave background (CMB)."
-  },
-  {
    "id": "2612.18777",
    "title": "Physics-Constrained Local Neural Operators with Gradient-Norm Task Balancing for Multi-Field Reconstruction of the Inner Solar Boundary State",
    "primary": "astro-ph.SR",
@@ -48,11 +22,10 @@
     "Rafal A. Angryk"
    ],
    "n_authors": 6,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Physics-constrained local neural operators with GradNorm loss balancing reconstruct six inner-boundary solar wind fields from radial velocity and magnetic field, reaching anomaly correlation above 0.99.",
    "topic": "Solar Physics and Heliophysics",
-   "model": null,
-   "excerpt": "The Solar wind is a continuous flow of charged particles emanating from the solar surface and governed by complex, interacting magnetohydrodynamic (MHD) processes."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.18551",
@@ -72,11 +45,10 @@
     "Matías Zaldarriaga"
    ],
    "n_authors": 3,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Neural Wiener filtering of partial-sky spherical CMB polarization maps with an optimal quadratic estimator recovers B-mode power spectra and reduces cosmological parameter uncertainties by 9–13%.",
    "topic": "Cosmology and Large-Scale Structure",
-   "model": null,
-   "excerpt": "We present an extension of our neural network-based Wiener filtering framework for Cosmic Microwave Background (CMB) polarization to realistic partial-sky observations on the sphere."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.18367",
@@ -99,11 +71,10 @@
     "B. Deshev"
    ],
    "n_authors": 20,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Photometric redshifts from flux matching, Gaussian processes, template fitting, and XGBoost are combined to build the WAVES catalogue and select targets, exceeding 98% completeness.",
    "topic": "Galaxies",
-   "model": null,
-   "excerpt": "Aims."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.18081",
@@ -122,11 +93,10 @@
     "V.G. Fainshtein"
    ],
    "n_authors": 2,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "A convolutional-Transformer model learns near-Sun solar wind boundary profiles from Earth measurements to forecast daily-mean speed at 1 AU five days ahead, with 76.6 km/s RMSE.",
    "topic": "Solar Physics and Heliophysics",
-   "model": null,
-   "excerpt": "Forecasts of the solar wind at Earth begin near the Sun, where heliospheric models require an inner boundary condition that no spacecraft measures routinely."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.17547",
@@ -150,11 +120,10 @@
     "Adi Inada"
    ],
    "n_authors": 7,
-   "relevant": null,
-   "summary": "",
-   "topic": "Time-Domain Astronomy and Transients",
-   "model": null,
-   "excerpt": "We present the machine learning reliability (Real/Bogus) model for the Vera C."
+   "relevant": true,
+   "summary": "A lightweight CNN Real/Bogus classifier scores Rubin image-difference detections in the alert pipeline, trained on synthetic sources and citizen-science-labeled real detections.",
+   "topic": "Source Detection, Deblending and Image Simulation",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.17535",
@@ -173,14 +142,18 @@
     "Michele Vallisneri"
    ],
    "n_authors": 1,
-   "relevant": null,
-   "summary": "",
-   "topic": "Stars and Stellar Spectroscopy",
-   "model": null,
-   "excerpt": "The Laser Interferometer Space Antenna will resolve thousands of Galactic binaries."
+   "relevant": true,
+   "summary": "Edelweiss uses a normalizing flow conditioned on residuals to propose sources in reversible-jump sampling of overlapping LISA Galactic binaries, recovering exact posteriors in benchmark tests.",
+   "topic": "Gravitational Waves",
+   "model": "deepseek-flash"
   }
  ],
- "excluded": [],
+ "excluded": [
+  {
+   "id": "2612.18793",
+   "title": "Conditional random field sampling for high-redshift extensions of lightcone simulations with application to CMB lensing"
+  }
+ ],
  "updated": "2026-12-14T07:43:05+00:00",
  "model": null
 }

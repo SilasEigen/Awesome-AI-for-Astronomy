@@ -96,11 +96,10 @@
     "He Wang"
    ],
    "n_authors": 2,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Conditional normalizing flow and convolutional network estimate instrumental-noise spectra from simulated Taiji data with 45 million overlapping Galactic binaries, recovering injected noise amplitudes.",
    "topic": "Gravitational Waves",
-   "model": null,
-   "excerpt": "Space-based gravitational-wave observations in the millihertz band will be signal dominated rather than noise dominated."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.16920",

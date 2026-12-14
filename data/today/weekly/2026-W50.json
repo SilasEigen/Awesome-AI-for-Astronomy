@@ -24,9 +24,22 @@
   "Surveys and Reviews": 1,
   "Datasets": 1
  },
- "overview": "",
- "themes": [],
- "highlights": [],
- "model": null,
- "updated": "2026-12-14T07:43:05+00:00"
+ "overview": "This period centres on simulation-based inference and neural posterior estimation for JWST retrievals, gravitational waves and gamma-ray backgrounds, alongside physics-guided and multimodal deep learning for survey and detector data. New resources include the PhyTS benchmark, gwskills, Euclid DR1 lens candidates and Gaia DR4 γ Doradus candidates.",
+ "themes": [
+  "Simulation-based and amortised inference",
+  "Physics-guided deep learning for survey and detector data",
+  "LLM agents and curated skills",
+  "Benchmarks and candidate catalogues",
+  "Multimodal and spectral representation learning"
+ ],
+ "highlights": [
+  "2612.10394",
+  "2612.10543",
+  "2612.10219",
+  "2612.11414",
+  "2612.06445",
+  "2612.16172"
+ ],
+ "model": "deepseek-flash",
+ "updated": "2026-12-14T10:40:31+00:00"
 }
