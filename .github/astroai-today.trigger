@@ -1,2 +1,2 @@
-2026-12-11
-Off-peak monitor: complete screening and summaries for 19 provisional papers from December 10–11.
+2026-12-14
+Off-peak monitor: complete model screening and summaries for 8 provisional papers from December 11 and 14.
