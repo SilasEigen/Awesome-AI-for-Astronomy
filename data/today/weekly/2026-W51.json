@@ -1,0 +1,19 @@
+{
+ "period": "2026-W51",
+ "start": "2026-12-14",
+ "end": "2026-12-20",
+ "final": false,
+ "count": 7,
+ "topics": {
+  "Cosmology and Large-Scale Structure": 2,
+  "Solar Physics and Heliophysics": 2,
+  "Galaxies": 1,
+  "Time-Domain Astronomy and Transients": 1,
+  "Stars and Stellar Spectroscopy": 1
+ },
+ "overview": "",
+ "themes": [],
+ "highlights": [],
+ "model": null,
+ "updated": "2026-12-14T07:43:05+00:00"
+}

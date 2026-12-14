@@ -2,8 +2,8 @@
  "period": "2026-W50",
  "start": "2026-12-07",
  "end": "2026-12-13",
- "final": false,
- "count": 30,
+ "final": true,
+ "count": 31,
  "topics": {
   "High-Energy Astrophysics and Astroparticle Physics": 5,
   "Simulation-Based Inference": 3,
@@ -11,6 +11,7 @@
   "Agents and Retrieval Systems": 3,
   "Cosmology and Large-Scale Structure": 2,
   "Foundation Models and Representation Learning": 2,
+  "Gravitational Waves": 2,
   "Time-Domain Astronomy and Transients": 1,
   "Benchmarks": 1,
   "Gravitational Lensing": 1,
@@ -21,25 +22,11 @@
   "Galaxies": 1,
   "Observing and Instrumentation": 1,
   "Surveys and Reviews": 1,
-  "Datasets": 1,
-  "Gravitational Waves": 1
+  "Datasets": 1
  },
- "overview": "Papers this week center on simulation-based and amortized inference, physics-guided deep learning, and LLM-agent workflows. Applications span JWST hot-Jupiter retrievals, Gaia DR4 variable stars, Euclid DR1 lens searches, LHAASO gamma/hadron separation, DESI/CMB cross-correlations, and gravitational-wave parameter estimation. New benchmarks and adapters target weak-signal time series and label-efficient or domain-shifted training.",
- "themes": [
-  "Amortized and simulation-based inference",
-  "Physics-guided deep learning and domain adaptation",
-  "LLM agents and curated skills",
-  "Gaia/Euclid catalogues and benchmarks",
-  "Neural emulators and low-rank adaptation"
- ],
- "highlights": [
-  "2612.10394",
-  "2612.10219",
-  "2612.11414",
-  "2612.10543",
-  "2612.16172",
-  "2612.12055"
- ],
- "model": "deepseek-flash",
- "updated": "2026-12-11T10:40:59+00:00"
+ "overview": "",
+ "themes": [],
+ "highlights": [],
+ "model": null,
+ "updated": "2026-12-14T07:43:05+00:00"
 }

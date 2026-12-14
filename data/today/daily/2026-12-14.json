@@ -1,0 +1,186 @@
+{
+ "date": "2026-12-14",
+ "papers": [
+  {
+   "id": "2612.18793",
+   "title": "Conditional random field sampling for high-redshift extensions of lightcone simulations with application to CMB lensing",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "published": "2026-12-11T16:30:25Z",
+   "comment": "11 pages, 7 figures. Submitted to MNRAS. Maps and code publicly available at http://www.star.ucl.ac.uk/GowerStreetSims/cmb_lensing/ and https://github.com/glass-dev/glass.ext.extend",
+   "journal_ref": "",
+   "doi": "",
+   "links": [
+    "https://github.com/glass-dev/glass.ext.extend"
+   ],
+   "authors": [
+    "Lorenzo Fusari",
+    "Niall Jeffrey",
+    "Benjamin Joachimi"
+   ],
+   "n_authors": 3,
+   "relevant": null,
+   "summary": "",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": null,
+   "excerpt": "We present a conditional sampling method that extends an N-body simulation-based lightcone with lognormal matter shells up to last scattering, which enables accurate modelling of lensing by the cosmic microwave background (CMB)."
+  },
+  {
+   "id": "2612.18777",
+   "title": "Physics-Constrained Local Neural Operators with Gradient-Norm Task Balancing for Multi-Field Reconstruction of the Inner Solar Boundary State",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR"
+   ],
+   "published": "2026-12-11T16:23:13Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Vignesh Kumar Pandian Sathia",
+    "Reza Mansouri",
+    "Sukirti Bhattarai",
+    "Dustin J. Kempton",
+    "Pete Riley",
+    "Rafal A. Angryk"
+   ],
+   "n_authors": 6,
+   "relevant": null,
+   "summary": "",
+   "topic": "Solar Physics and Heliophysics",
+   "model": null,
+   "excerpt": "The Solar wind is a continuous flow of charged particles emanating from the solar surface and governed by complex, interacting magnetohydrodynamic (MHD) processes."
+  },
+  {
+   "id": "2612.18551",
+   "title": "From spherical CMB maps to cosmological constraints: neural Wiener filtering and optimal quadratic power spectrum estimation",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "published": "2026-12-11T14:13:36Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Belén Costanza",
+    "Claudia G. Scóccola",
+    "Matías Zaldarriaga"
+   ],
+   "n_authors": 3,
+   "relevant": null,
+   "summary": "",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": null,
+   "excerpt": "We present an extension of our neural network-based Wiener filtering framework for Cosmic Microwave Background (CMB) polarization to realistic partial-sky observations on the sphere."
+  },
+  {
+   "id": "2612.18367",
+   "title": "Wide Area VISTA Extragalactic Survey (WAVES): photometric redshift catalogue and target selection for spectroscopy",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-11T11:31:44Z",
+   "comment": "17 pages, 21 figures, submitted to A&A",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "L. E. Suelves",
+    "G. Kaur",
+    "I. Baldry",
+    "S. Bellstedt",
+    "M. Bilicki",
+    "B. Deshev"
+   ],
+   "n_authors": 20,
+   "relevant": null,
+   "summary": "",
+   "topic": "Galaxies",
+   "model": null,
+   "excerpt": "Aims."
+  },
+  {
+   "id": "2612.18081",
+   "title": "SW-CAST: Solar Wind Convolutional-Attention Spatio-Temporal Forecaster",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR"
+   ],
+   "published": "2026-12-11T07:19:32Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Yaroslav Egorov",
+    "V.G. Fainshtein"
+   ],
+   "n_authors": 2,
+   "relevant": null,
+   "summary": "",
+   "topic": "Solar Physics and Heliophysics",
+   "model": null,
+   "excerpt": "Forecasts of the solar wind at Earth begin near the Sun, where heliospheric models require an inner boundary condition that no spacecraft measures routinely."
+  },
+  {
+   "id": "2612.17547",
+   "title": "The Real-Bogus Machine Learning Model for the Vera C. Rubin Observatory",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.HE"
+   ],
+   "published": "2026-12-10T19:00:06Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Tatiana Acero-Cuellar",
+    "Eric C. Bellm",
+    "Federica B. Bianco",
+    "Bruno O. Sanchez",
+    "Masao Sako",
+    "Adi Inada"
+   ],
+   "n_authors": 7,
+   "relevant": null,
+   "summary": "",
+   "topic": "Time-Domain Astronomy and Transients",
+   "model": null,
+   "excerpt": "We present the machine learning reliability (Real/Bogus) model for the Vera C."
+  },
+  {
+   "id": "2612.17535",
+   "title": "Edelweiss: reversible-jump sampling of LISA Galactic binaries with learned residual-conditioned proposals",
+   "primary": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-10T19:00:02Z",
+   "comment": "21 pages, 7 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Michele Vallisneri"
+   ],
+   "n_authors": 1,
+   "relevant": null,
+   "summary": "",
+   "topic": "Stars and Stellar Spectroscopy",
+   "model": null,
+   "excerpt": "The Laser Interferometer Space Antenna will resolve thousands of Galactic binaries."
+  }
+ ],
+ "excluded": [],
+ "updated": "2026-12-14T07:43:05+00:00",
+ "model": null
+}

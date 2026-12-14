@@ -79,6 +79,30 @@
    "model": "deepseek-flash"
   },
   {
+   "id": "2612.17517",
+   "title": "Learning Instrumental Noise Profiles in Signal-confusion Scenarios for Space-based Gravitational-wave Detectors",
+   "primary": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-10T15:55:23Z",
+   "comment": "16 pages, 8 figures, 4 tables. See arXiv:2612.03439 for a follow-up study extending this methodology",
+   "journal_ref": "Research in Astronomy and Astrophysics, 27, 045004 (2027)",
+   "doi": "10.1088/1674-4527/aeae0c",
+   "links": [],
+   "authors": [
+    "Dingkai Zhang",
+    "He Wang"
+   ],
+   "n_authors": 2,
+   "relevant": null,
+   "summary": "",
+   "topic": "Gravitational Waves",
+   "model": null,
+   "excerpt": "Space-based gravitational-wave observations in the millihertz band will be signal dominated rather than noise dominated."
+  },
+  {
    "id": "2612.16920",
    "title": "A Comparative Study of Deep Learning Strategies to Mitigate Simulation-Data Discrepancy in Imaging Atmospheric Cherenkov Telescope Observations: A Case Study with the CTAO LST-1",
    "primary": "astro-ph.IM",
@@ -278,6 +302,6 @@
    "title": "From Halos to Galaxies. XIV: Why Central Pure Disk Galaxies Survive: Halo Mass, Disk Stability, and Weak Quenching Pathways"
   }
  ],
- "updated": "2026-12-11T09:53:45+00:00",
+ "updated": "2026-12-14T07:43:05+00:00",
  "model": null
 }
